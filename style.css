@@ -1,0 +1,456 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+    font-family: sans-serif;
+}
+
+@media screen and (min-width: 700px) and (max-width: 1920px) {
+    .PC {
+        display: block;
+        width: 100%;
+    }
+    
+    .mini {
+        display: none;
+    }
+    
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(40, 40, 40);
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.left {
+    left: 23vw;
+    top: 2vh;
+    font-size: 155px;
+    font-weight: 900;
+    color: azure;
+    opacity: 0.1;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    transform: rotate(90deg) scaleX(0.8) scaleY(2);
+    transform-origin: top left;
+    white-space: nowrap;
+}
+
+.right {
+    right: 23vw;
+    top: 3vh;
+    font-size: 155px;
+    font-weight: 900;
+    color: azure;
+    opacity: 0.1;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    transform: rotate(270deg) scaleX(0.81) scaleY(2);
+    transform-origin: top right;
+    white-space: nowrap;
+}
+
+ul {
+    list-style: none;
+}
+
+.greek {
+    border-top: 2.5px dotted rgb(255, 255, 255);
+    font-size: 16px;
+    writing-mode: vertical-lr;
+    letter-spacing: 4.2px;
+    line-height: 3.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    font-weight: lighter;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+
+.nordic {
+    border-top: 2.5px dotted rgb(255, 255, 255);
+    font-size: 16px;
+    writing-mode: vertical-lr;
+    letter-spacing: 4.2px;
+    line-height: 3.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    font-weight: lighter;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+.persian {
+    border-top: 2.5px dotted rgb(255, 255, 255);
+    font-size: 16px;
+    writing-mode: vertical-lr;
+    letter-spacing: 4.2px;
+    line-height: 3.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    font-weight: lighter;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.egypt {
+    border-top: 2.5px dotted rgb(255, 255, 255);
+    font-size: 16px;
+    writing-mode: vertical-lr;
+    letter-spacing: 4.2px;
+    line-height: 3.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    font-weight: lighter;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.china {
+    border-top: 2.5px dotted rgb(255, 251, 251);
+    font-size: 16px;
+    writing-mode: vertical-lr;
+    letter-spacing: 4.2px;
+    line-height: 3.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    font-weight: lighter;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.japan {
+    border-top: 2.5px dotted rgb(255, 255, 255);
+    font-size: 16px;
+    writing-mode: vertical-lr;
+    letter-spacing: 4.2px;
+    line-height: 3.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    font-weight: lighter;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.egypt {
+    border-top: 2.5px dotted rgb(255, 255, 255);
+    font-size: 16px;
+    writing-mode: vertical-lr;
+    letter-spacing: 4.2px;
+    line-height: 3.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    font-weight: lighter;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.korea {
+    border-top: 2.5px dotted rgb(255, 255, 255);
+    font-size: 16px;
+    writing-mode: vertical-lr;
+    letter-spacing: 4.2px;
+    line-height: 3.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    font-weight: lighter;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.typo {
+    font-family: monospace;
+    text-align: right;
+    font-size: 50px;
+    letter-spacing: 4.5px;
+    line-height: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(198, 203, 203);
+    font-weight: bold;
+    }
+}
+
+@media screen and (max-width: 699px) {
+    .PC {
+        display: none;
+        width: 100%;
+    }
+
+    .mini {
+        display: block;
+    }
+
+    body {
+          background-color: rgb(40, 40, 40);
+          display: block;
+          overflow-x: hidden;
+    }
+        
+    .p1 {
+        font-size: 150px;
+        font-weight: 900;
+        font-weight: bold;
+        flex-direction: column;
+        position: absolute;
+        display: flex;
+        top: 520px;
+        right: 0vw;
+        opacity: 0.2;
+        transform: rotate(90deg) scaleX(0.75) scaleY(2);
+        white-space: nowrap;
+        transform-origin: center right;
+        color: azure;
+    }
+        .greek {
+
+            font-size: 12px;
+            letter-spacing: 4.2px;
+            line-height: 3.5;
+            display: flex;
+            color: azure;
+            font-weight: lighter;
+            width: fit-content;
+            top: 0vh;
+            left: 0vw;
+            border-bottom: 1px dotted rgba(240, 255, 255, 0.73);
+            position: relative;
+            align-items: flex-end;
+            justify-content: space-between;
+        }
+        
+    .p2 {
+        font-size: 150px;
+        font-weight: 900;
+        font-weight: bold;
+        flex-direction: column;
+        position: absolute;
+        display: flex;
+        top: 1230px;
+        right: 26vw;
+        opacity: 0.2;
+        transform: rotate(90deg) scaleX(0.75) scaleY(2);
+        white-space: nowrap;
+        transform-origin: center right;
+        color: azure;
+    }    
+        .nordic {
+            
+            font-size: 12px;
+            letter-spacing: 4.2px;
+            line-height: 3.5;
+            display: flex;
+            color: azure;
+            font-weight: lighter;
+            width: fit-content;
+            border-bottom: 1px dotted rgba(240, 255, 255, 0.73);
+            align-items: flex-end;
+            justify-content: space-between;
+            
+        }
+        
+        .p3 {
+            font-size: 150px;
+            font-weight: 900;
+            font-weight: bold;
+            flex-direction: column;
+            position: absolute;
+            display: flex;
+            top: 1820px;
+            right: 36vw;
+            opacity: 0.2;
+            transform: rotate(90deg) scaleX(0.65) scaleY(2);
+            white-space: nowrap;
+            transform-origin: center right;
+            color: azure;
+        }
+
+        .persian {
+
+            font-size: 12px;
+            letter-spacing: 4.2px;
+            line-height: 3.5;
+            display: flex;
+            color: azure;
+            font-weight: lighter;
+            width: fit-content;
+            border-bottom: 1px dotted rgba(240, 255, 255, 0.73);
+            align-items: flex-end;
+            justify-content: space-between;
+            
+        }
+
+        .p4 {
+            font-size: 150px;
+            font-weight: 900;
+            font-weight: bold;
+            flex-direction: column;
+            position: absolute;
+            display: flex;
+            top: 2460px;
+            right: 42vw;
+            opacity: 0.2;
+            transform: rotate(90deg) scaleX(0.84) scaleY(2);
+            white-space: nowrap;
+            transform-origin: center right;
+            color: azure;
+        }
+        
+        .egypt {
+            
+            font-size: 12px;
+            letter-spacing: 4.2px;
+            line-height: 3.5;
+            display: flex;
+            color: azure;
+            font-weight: lighter;
+            width: fit-content;
+            border-bottom: 1px dotted rgba(240, 255, 255, 0.73);
+            align-items: flex-end;
+            justify-content: space-between;
+            
+        }
+
+        .p5 {
+            font-size: 150px;
+            font-weight: 900;
+            font-weight: bold;
+            flex-direction: column;
+            position: absolute;
+            display: flex;
+            top: 3110px;
+            right: 26vw;
+            opacity: 0.2;
+            transform: rotate(90deg) scaleX(0.92) scaleY(2);
+            white-space: nowrap;
+            transform-origin: center right;
+            color: azure;
+        }
+        
+        .china {
+            
+            font-size: 12px;
+            letter-spacing: 4.2px;
+            line-height: 3.5;
+            display: flex;
+            color: azure;
+            font-weight: lighter;
+            width: fit-content;
+            border-bottom: 1px dotted rgba(240, 255, 255, 0.73);
+            align-items: flex-end;
+            justify-content: space-between;
+
+        }
+
+        .p6 {
+            font-size: 150px;
+            font-weight: 900;
+            font-weight: bold;
+            flex-direction: column;
+            position: absolute;
+            display: flex;
+            top: 3810px;
+            right: 43vw;
+            opacity: 0.2;
+            transform: rotate(90deg) scaleX(0.96) scaleY(2);
+            white-space: nowrap;
+            transform-origin: center right;
+            color: azure;
+            position: absolute;
+            z-index: 10;
+        }
+        
+        .japan {
+            
+            font-size: 12px;
+            letter-spacing: 4.2px;
+            line-height: 3.5;
+            display: flex;
+            color: azure;
+            font-weight: lighter;
+            width: fit-content;
+            border-bottom: 1px dotted rgba(240, 255, 255, 0.73);
+            align-items: flex-end;
+            justify-content: space-between;
+
+        }
+        
+        .p7 {
+            font-size: 150px;
+            font-weight: 900;
+            font-weight: bold;
+            flex-direction: column;
+            position: absolute;
+            display: flex;
+            top: 4430px;
+            right: 34vw;
+            opacity: 0.2;
+            transform: rotate(90deg) scaleX(0.9) scaleY(2);
+            white-space: nowrap;
+            transform-origin: center right;
+            color: azure;
+        }
+        
+        .korea {
+            
+            font-size: 12px;
+            letter-spacing: 4.2px;
+            line-height: 3.5;
+            display: flex;
+            color: azure;
+            font-weight: lighter;
+            width: fit-content;
+            border-bottom: 1px dotted rgba(240, 255, 255, 0.73);
+            align-items: flex-end;
+            justify-content: space-between;
+
+        }
+
+        .typo2 {
+            font-family: monospace;
+            text-align: right;
+            font-size: 50px;
+            letter-spacing: 4.5px;
+            line-height: 5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgb(198, 203, 203);
+            font-weight: bold;
+        }
+
+    }
